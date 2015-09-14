@@ -6,5 +6,8 @@ This is my biggest software undertaking yet, so I'm going to make an effort to d
 
 ## Pages
 
+### General Program Details
+ * [test]
+
 ### GUI Aspects:
  * [Process Log](https://github.com/ccd-utexas/ProEMOnline/wiki/Process-Log)
