@@ -10,3 +10,5 @@ The stage variable keeps track of what mode the program is currently operating i
 * `spefile` (string)
 Filename of the spe file being operated on.
 
+* `ptr` (int)
+The number of the last loaded frame.  Why "ptr"?  Who knows.
