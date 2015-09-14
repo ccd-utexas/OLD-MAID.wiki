@@ -7,8 +7,8 @@ This is my biggest software undertaking yet, so I'm going to make an effort to d
 ## Pages
 
 ### General Program Details
- * [Base Variables]
- * [Event Loop]
+ * [Base Variables](https://github.com/ccd-utexas/ProEMOnline/wiki/Base-Variables)
+ * [Event Loop](https://github.com/ccd-utexas/ProEMOnline/wiki/Event-Loop)
 
 ### GUI Aspects:
  * [Process Log](https://github.com/ccd-utexas/ProEMOnline/wiki/Process-Log)
