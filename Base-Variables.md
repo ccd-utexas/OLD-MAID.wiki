@@ -6,3 +6,7 @@ The stage variable keeps track of what mode the program is currently operating i
   * Stage 1 - SPE file open, stars are being selected
   * Stage 2 - Online data reduction and aperture photometry/plotting is being done.
   * Stage 3 - End of data acquisition detected. Final data written to file.  Timestamps verified.  Log saved.  Weather/time log data saved.
+
+* `spefile` (string)
+Filename of the spe file being operated on.
+
