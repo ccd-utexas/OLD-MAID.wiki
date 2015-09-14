@@ -2,7 +2,7 @@ The Process Log displays a thorough history of all calculations and data manipul
 
 The Process Log dock item is **d2**.
 
-Messages can be sent to the log the log(text,level) command:
+Messages can be sent to the log using the log(text,level) command:
 
     def log(text,level=0):
         '''log messages to the process log and log file
