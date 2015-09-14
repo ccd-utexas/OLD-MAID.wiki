@@ -13,3 +13,24 @@ Stage 1 begins with the selection of an SPE file.  Here:
 
 ## Stage 2 - Online reduction
 
+The program is constantly checking for new data.  Each time it revisits the SPE file:
+1. New frames are read in and reduced (dark subtracted and flat fielded).
+2. Aperture photometry is performed for a range of apertures (automatically following the stars).
+3. The optimal aperture and combination of comparison stars are assessed, and plots are updated.
+
+During this process, there are a variety of opportunities for user intervention:
+* Any bad points (outliers) in the light curve can be clicked on and subsequently ignored.
+* In the event that the star-following routine loses track of a star, they can be hand-selected again at any arbitrary frame.
+* Other customization stuff like changing the smoothing level for the smoothed light curve, etc.
+
+## Stage 3 - Finalization
+
+Stage 3 begins when the software detects the presence of footer metadata in the SPE file, signifying that data acquisition has stopped.  The following final steps are done:
+
+* Final light curves are written to the data folder.
+* Images of the light curve and FT are saved.
+* The observing log is saved.
+* The timestamps are validated.
+* Verify that the calibrations used match the experimental setup.
+* Weather data, night report, and the history of clock corrections are saved.
+* Wait until new file in opened to go back to Stage 1.
