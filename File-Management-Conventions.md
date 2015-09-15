@@ -18,3 +18,7 @@ If the program *thinks* it has located the correct files to reduce the current d
 Since information about the filter being used is not recorded to the SPE files in a uniform way (usually it's indicated in the filename somehow), if multiple flat runs are present, the observer will have to select the correct one.
 
 If sufficient calibration files are not available, the program can be instructed to proceed on the unreduced frames.  If the calibration frames used are not ideal (e.g., from a previous night), the user can flag that the online reduction is not optimal for the archive.
+
+## Big Warnings:
+
+Currently, the way the program searches for data is very simple, with some major weaknesses.  The reductions will only work if you follow the file management conventions above, **and** all binning, gain, etc. is uniform through the night and all there is only one set of flats taken through the same filter as the science frames.
