@@ -50,4 +50,17 @@ Background variance per frame.
 * `binning` (int)
 Current binning.  Guessed from image dimensions.
 
+### Defined at the start of Stage 2 codeblock
 
+* `apsizes` (1d numpy array)
+List of aperture sizes to compute.  Default 1-10 in steps of 1. _(in super pixels now, change in terms of binning eventually)_
+
+* `r_in` (float)  
+inner sky annulus radius _(in super pixels now, change in terms of binning eventually)_
+
+
+* `r_out` (float) 
+outer sky anulus radius _(in super pixels now, change in terms of binning eventually)_
+
+* `photresults` (3d numpy array)
+Light curve counts from different stars/apertures. First index is frame number.  Second index is star number.  Third index is aperture number.
