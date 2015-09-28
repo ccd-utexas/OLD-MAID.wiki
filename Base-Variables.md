@@ -13,41 +13,41 @@ The stage variable keeps track of what mode the program is currently operating i
 * `spefile` (string)
 Filename of the spe file being operated on.
 
-* 'spe' (spe file data)
+* `spe` (spe file data)
 Holds the data of recently opened spe file.
 
-* 'framenum' (int)
+* `framenum` (int)
 The number of the last loaded frame.  Starts at -1 before data is read.
 
-* 'selectingstars' (bool)
+* `selectingstars` (bool)
 Flag to indicate whether we are currently selecting stars in the frame
 
-* 'numstars' (int)
+* `numstars` (int)
 Number of stars to do photometry on (target first)
 0 means we haven't selected stars yet.
 
-* 'stars' (list of list of list)
+* `stars` (list of list of list)
 Star coords.  First index is frame number.  Second index is star number. 2-element list is x and y positions.
 
-* 'img' (numpy array)
+* `img` (numpy array)
 Processed image data.
 
-* 'displayimg' (numpy array)
+* `displayimg` (numpy array)
 Doctored a bit to look nice in the display (outliers removed).
 
-* 'times' (list)
+* `times` (list)
 Time elapsed (num frames * exp time)
 
-* 'pixdist' (int)
+* `pixdist` (int)
 Search radius (box for now). default 10 super-pixels
 
-* 'backmed' (list)
+* `backmed` (list)
 Median background counts per frame.
 
-* 'backvar' (list)
+* `backvar` (list)
 Background variance per frame.
 
-* 'binning' (int)
+* `binning` (int)
 Current binning.  Guessed from image dimensions.
 
 
