@@ -16,6 +16,12 @@ Filename of the spe file being operated on.
 * `spe` (spe file data)
 Holds the data of recently opened spe file.
 
+* `dark` (numpy array)
+Holds combined dark to be subtracted from each science frame.
+
+* `flat` (numpy array)
+Holds combined, dark-subtracted, normalized flat to be divided from each dark-subtracted science frame.
+
 * `framenum` (int)
 The number of the last loaded frame.  Starts at -1 before data is read.
 
