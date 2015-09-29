@@ -7,6 +7,7 @@ This is my biggest software undertaking yet, so I'm going to make an effort to d
 ## Pages
 
 ### General Program Details
+ * [User Guide](https://github.com/ccd-utexas/OLD-MAID/wiki/User-Guide)
  * [Base Variables](https://github.com/ccd-utexas/ProEMOnline/wiki/Base-Variables)
  * [Event Loop](https://github.com/ccd-utexas/ProEMOnline/wiki/Event-Loop)
 
