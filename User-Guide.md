@@ -11,14 +11,14 @@ The first image should now be displayed.
 3. Select your calibration frames in the following order under the Calibrations tab:
 
 * Dark SPE for science frames (should have the same exposure time as science frames).
-* Flat field SPE through the same filter as science frames.
 * Dark SPE for flat fields (should have the same exposure time as flat frames).
+* Flat field SPE through the same filter as science frames.
 
-You should see the displayed image get progressively further calibrated at steps with each dark frame selected.
+You should see the displayed image get progressively further calibrated upon loading the first dark and the flat.  If for some reason you did not acquire the required calibration frames at the beginning of the night, you can skip this step and do temporary online photometry on the unreduced frames.
 
 4. Click on the stars that you want to measure photometry for, selecting the target first.
 
-Note that the star tracking algorithm is quite rudimentary and will likely have trouble with faint stars with a brighter nearby neighbor.  Only select the brighter of these pairs of stars if you must select one.
+Note that the star tracking algorithm is quite rudimentary and will likely have trouble with faint stars with a brighter nearby neighbor.  Only select the brighter of these pairs of stars if you must select one.  Currently, the displayed light curve is only the target flux divided by the first comp star you selected.  Choose a friendly one (away from edges and other stars).
 
 5. Start running the photometry by clicking File > Run Photometry or pressing Ctrl+R.
 
@@ -26,7 +26,7 @@ The display should start updating with the most recently acquired frame. Hopeful
 
 The top left panel shows a divided light curve of the target.  A smoothed version is available via the tab.
 
-The second panel down on the left shows the raw counts for the comparison star.  The tab behind it is not presently active.
+The second panel down on the left shows the raw counts for the comparison stars.  The tabs behind display sky brightness and seeing (seeing not yet implemented).
 
 The bottom left panel shows the FT.
 
