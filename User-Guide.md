@@ -10,9 +10,9 @@ Note: You should get autoguiding with Guide82 running ASAP after beginning data 
 
 3. Select your calibration frames in the following order under the Calibrations tab:
 
-* Dark SPE for science frames (should have the same exposure time as science frames).
-* Dark SPE for flat fields (should have the same exposure time as flat frames).
-* Flat field SPE through the same filter as science frames.
+    * Dark SPE for science frames (should have the same exposure time as science frames).
+    * Dark SPE for flat fields (should have the same exposure time as flat frames).
+    * Flat field SPE through the same filter as science frames.
 
     You should see the displayed image get progressively further calibrated upon loading the first dark and the flat.  If for some reason you did not acquire the required calibration frames at the beginning of the night, you can skip this step and do temporary online photometry on the unreduced frames.
 
