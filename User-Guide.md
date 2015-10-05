@@ -1,4 +1,4 @@
-I will try to keep this up to date with the current instructions for using the OLD MAID software that is installed on argos-dev and argos-dev2 for displaying and analyzing time series photometry obtained with the ProEM Camera through LightField.
+1. I will try to keep this up to date with the current instructions for using the OLD MAID software that is installed on argos-dev and argos-dev2 for displaying and analyzing time series photometry obtained with the ProEM Camera through LightField.
 
 Note: You should get autoguiding with Guide82 running ASAP after beginning data acquisition.  You should also have saved at least two frames before attempting to load SPE file into program.
 
@@ -6,7 +6,7 @@ Note: You should get autoguiding with Guide82 running ASAP after beginning data 
 
 2. Select the SPE file that you are currently acquiring by clicking File > Open SPE or press Ctrl+O.
 
-The first image should now be displayed.
+    The first image should now be displayed.
 
 3. Select your calibration frames in the following order under the Calibrations tab:
 
@@ -32,4 +32,4 @@ The bottom left panel shows the FT.
 
 Autoscaling of all panels is interrupted if you zoom in (scroll wheel) or pan (click and drag).  To enable autoscaling again, mouseover the panel and click the small "A" in the bottom left corner.
 
-When the code breaks, please let me know! -Keaton
+When the code breaks, please let me know! -Keaton 
