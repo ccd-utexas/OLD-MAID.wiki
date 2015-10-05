@@ -1,4 +1,4 @@
-1. I will try to keep this up to date with the current instructions for using the OLD MAID software that is installed on argos-dev and argos-dev2 for displaying and analyzing time series photometry obtained with the ProEM Camera through LightField.
+I will try to keep this up to date with the current instructions for using the OLD MAID software that is installed on argos-dev and argos-dev2 for displaying and analyzing time series photometry obtained with the ProEM Camera through LightField.
 
 Note: You should get autoguiding with Guide82 running ASAP after beginning data acquisition.  You should also have saved at least two frames before attempting to load SPE file into program.
 
@@ -14,7 +14,7 @@ Note: You should get autoguiding with Guide82 running ASAP after beginning data 
 * Dark SPE for flat fields (should have the same exposure time as flat frames).
 * Flat field SPE through the same filter as science frames.
 
-You should see the displayed image get progressively further calibrated upon loading the first dark and the flat.  If for some reason you did not acquire the required calibration frames at the beginning of the night, you can skip this step and do temporary online photometry on the unreduced frames.
+   You should see the displayed image get progressively further calibrated upon loading the first dark and the flat.  If for some reason you did not acquire the required calibration frames at the beginning of the night, you can skip this step and do temporary online photometry on the unreduced frames.
 
 4. Click on the stars that you want to measure photometry for, selecting the target first.
 
