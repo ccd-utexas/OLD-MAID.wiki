@@ -1,8 +1,6 @@
 I will try to keep this up to date with the current instructions for using the OLD MAID software that is installed on argos-dev and argos-dev2 for displaying and analyzing time series photometry obtained with the ProEM Camera through LightField.
 
-As of 09/29/2015, the software is not yet installed, so this isn't applicable outside of my mind.
-
-Note: You should get autoguiding with Guide82 running ASAP after beginning data acquisition.
+Note: You should get autoguiding with Guide82 running ASAP after beginning data acquisition.  You should also have saved at least two frames before attempting to load SPE file into program.
 
 1. Start OLD-MAID.  There should be something called OLD-MAID on the desktop.  Double click on it.
 
