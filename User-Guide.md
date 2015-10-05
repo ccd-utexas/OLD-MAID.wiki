@@ -18,18 +18,18 @@ Note: You should get autoguiding with Guide82 running ASAP after beginning data 
 
 4. Click on the stars that you want to measure photometry for, selecting the target first.
 
-Note that the star tracking algorithm is quite rudimentary and will likely have trouble with faint stars with a brighter nearby neighbor.  Only select the brighter of these pairs of stars if you must select one.  Currently, the displayed light curve is only the target flux divided by the first comp star you selected.  Choose a friendly one (away from edges and other stars).
+    Note that the star tracking algorithm is quite rudimentary and will likely have trouble with faint stars with a brighter nearby neighbor.  Only select the brighter of these pairs of stars if you must select one.  Currently, the displayed light curve is only the target flux divided by the first comp star you selected.  Choose a friendly one (away from edges and other stars).
 
 5. Start running the photometry by clicking File > Run Photometry or pressing Ctrl+R.
 
-The display should start updating with the most recently acquired frame. Hopefully the circles stay on the stars. If an outlier appears, click the offending point and it will be discarded.  Should you regret your discard, there's a menu option to bring all points back into play.
+    The display should start updating with the most recently acquired frame. Hopefully the circles stay on the stars. If an outlier appears, click the offending point and it will be discarded.  Should you regret your discard, there's a menu option to bring all points back into play.
 
-The top left panel shows a divided light curve of the target.  A smoothed version is available via the tab.
+    The top left panel shows a divided light curve of the target.  A smoothed version is available via the tab.
 
-The second panel down on the left shows the raw counts for the comparison stars.  The tabs behind display sky brightness and seeing (seeing not yet implemented).
+    The second panel down on the left shows the raw counts for the comparison stars.  The tabs behind display sky brightness and seeing (seeing not yet implemented).
 
-The bottom left panel shows the FT.
+    The bottom left panel shows the FT.
 
-Autoscaling of all panels is interrupted if you zoom in (scroll wheel) or pan (click and drag).  To enable autoscaling again, mouseover the panel and click the small "A" in the bottom left corner.
+    Autoscaling of all panels is interrupted if you zoom in (scroll wheel) or pan (click and drag).  To enable autoscaling again, mouseover the panel and click the small "A" in the bottom left corner.
 
 When the code breaks, please let me know! -Keaton 
