@@ -14,7 +14,7 @@ Note: You should get autoguiding with Guide82 running ASAP after beginning data 
 * Dark SPE for flat fields (should have the same exposure time as flat frames).
 * Flat field SPE through the same filter as science frames.
 
-   You should see the displayed image get progressively further calibrated upon loading the first dark and the flat.  If for some reason you did not acquire the required calibration frames at the beginning of the night, you can skip this step and do temporary online photometry on the unreduced frames.
+    You should see the displayed image get progressively further calibrated upon loading the first dark and the flat.  If for some reason you did not acquire the required calibration frames at the beginning of the night, you can skip this step and do temporary online photometry on the unreduced frames.
 
 4. Click on the stars that you want to measure photometry for, selecting the target first.
 
