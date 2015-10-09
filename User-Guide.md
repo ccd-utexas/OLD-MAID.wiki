@@ -2,7 +2,7 @@ I will try to keep this up to date with the current instructions for using the O
 
 Note: You should get autoguiding with Guide82 running ASAP after beginning data acquisition.  You should also have saved at least two frames before attempting to load SPE file into program.
 
-1. Start OLD-MAID.  There should be something called OLD-MAID on the desktop.  Double click on it.
+1. Start OLD-MAID.  There should be a file called "OLDMAID.bat" on the desktop.  Double click on it.
 
 2. Select the SPE file that you are currently acquiring by clicking File > Open SPE or press Ctrl+O.
 
@@ -18,7 +18,7 @@ Note: You should get autoguiding with Guide82 running ASAP after beginning data 
 
 4. Click on the stars that you want to measure photometry for, selecting the target first.
 
-    Note that the star tracking algorithm is quite rudimentary and will likely have trouble with faint stars with a brighter nearby neighbor.  Only select the brighter of these pairs of stars if you must select one.  Currently, the displayed light curve is only the target flux divided by the first comp star you selected.  Choose a friendly one (away from edges and other stars).
+    Note that the star tracking algorithm is quite rudimentary and will likely have trouble with faint stars with a brighter nearby neighbor.  Only select the brighter of these pairs of stars if you must select one.  By default, the displayed light curve is only the target flux divided by the first comp star you selected, but you can choose to divide by a different one through the "Interact" menu.  Try to choose friendly comparison stars (away from edges and other stars).
 
 5. Start running the photometry by clicking File > Run Photometry or pressing Ctrl+R.
 
@@ -31,5 +31,7 @@ Note: You should get autoguiding with Guide82 running ASAP after beginning data 
     The bottom left panel shows the FT.
 
     Autoscaling of all panels is interrupted if you zoom in (scroll wheel) or pan (click and drag).  To enable autoscaling again, mouseover the panel and click the small "A" in the bottom left corner.
+
+    The program does not yet choose an optimal aperture automatically.  You can change the aperture size for the displayed data through the "Interact" menu.
 
 When the code breaks, please let me know! -Keaton 
