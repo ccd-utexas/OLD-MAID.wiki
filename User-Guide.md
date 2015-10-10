@@ -34,4 +34,8 @@ Note: You should get autoguiding with Guide82 running ASAP after beginning data 
 
     The program does not yet choose an optimal aperture automatically.  You can change the aperture size for the displayed data through the "Interact" menu.
 
+
+6. Once you stop acquiring new data, the program should catch up and detect the presence of a footer in the SPE file pretty quickly.  To reduce the data from your next run on a new target, close the OLD MAID program down completely first and then restart it.
+
+
 When the code breaks, please let me know! -Keaton 
